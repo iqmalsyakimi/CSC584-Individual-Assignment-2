@@ -133,7 +133,7 @@ screenshots/Screenshot 2026-12-03 160706.png
 screenshots/Screenshot 2026-12-03 160713.png
 
 ### View All Profiles
-![View All Profiles](screenshots/view.png)
+screenshots/Screenshot 2026-12-03 160720.png
 
 ### Search Result
 ![Search Result](screenshots/search.png)
