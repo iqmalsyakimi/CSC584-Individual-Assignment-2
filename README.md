@@ -149,6 +149,6 @@ http://localhost:8080/PersonalProfile/
 
 <div align="center">
 
-Made for **CSC584** by YOUR FULL NAME
+Made for **CSC584** by MUHAMMAD IQMAL SYAKIMI BIN IBRAHIM
 
 </div>
