@@ -127,16 +127,16 @@ http://localhost:8080/PersonalProfile/
 ## 🖼️ Screenshots
 
 ### Create Profile
-screenshots/Screenshot2026-12-03160706.png
+![Create Profile](screenshots/Screenshot%202026-12-03%20160706.png)
 
 ### Profile Details
-screenshots/Screenshot2026-12-03160713.png
+![Profile Details](screenshots/Screenshot%202026-12-03%20160713.png)
 
 ### View All Profiles
-screenshots/Screenshot2026-12-03160720.png
+![View All Profiles](screenshots/Screenshot%202026-12-03%20160720.png)
 
 ### Search Result
-screenshots/Screenshot2026-12-03160735.png
+![Search Result](screenshots/Screenshot%202026-12-03%20160735.png)
 
 ---
 
