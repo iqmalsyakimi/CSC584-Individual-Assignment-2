@@ -1,54 +1,152 @@
-\# Personal Profile Web Application
+<div align="center">
 
+# 🎓 Student Profile Management System
 
+**CSC584 – Individual Assignment 2**
 
-\## Project Description
+![Java](https://img.shields.io/badge/Java-8-orange?logo=openjdk&logoColor=white)
+![Servlet](https://img.shields.io/badge/Servlet-JSP-blue)
+![JDBC](https://img.shields.io/badge/JDBC-Derby-green)
+![Server](https://img.shields.io/badge/Server-GlassFish_4.1.1-yellow)
+![IDE](https://img.shields.io/badge/IDE-NetBeans-1B6AC6?logo=apachenetbeanside&logoColor=white)
 
-Personal Profile is a Java-based web application that displays personal profile information through a web browser.
+</div>
 
+---
 
+## 👤 Student Information
 
-\## Technologies Used
+| | |
+|---|---|
+| **Name** | YOUR FULL NAME |
+| **Student ID** | YOUR STUDENT ID |
+| **Course** | CSC584 |
+| **Assignment** | Individual Assignment 2 |
 
-\- Java
+---
 
-\- Java Servlet
+## 📖 Project Description
 
-\- JSP (JavaServer Pages)
+The Student Profile Management System is a Java web application that lets users create, store, view and search student profiles. Data is saved in a Derby database through JDBC, and the application follows the **MVC (Model–View–Controller)** pattern.
 
-\- HTML
+| Component | Role | File |
+|---|---|---|
+| **Model** | JavaBean holding profile data | `ProfileBean.java` |
+| **View** | JSP and HTML pages | `index.html`, `profile.jsp`, `viewProfiles.jsp` |
+| **Controller** | Servlet handling requests and JDBC | `ProfileServlet.java` |
 
-\- Apache Tomcat
+---
 
-\- NetBeans IDE
+## ✨ Features
 
+- ✅ **Create Profile**: submit a profile through an HTML form (HTTP POST)
+- ✅ **Save to Database**: profile data is stored using JDBC
+- ✅ **Profile Details Page**: shows the submitted profile after it is saved
+- ✅ **View All Profiles**: displays every record in a neat table
+- ✅ **Search Profile** (Option A): search by Student ID, Name or Programme
+- ✅ **Duplicate ID Handling**: shows a friendly message if the Student ID already exists
+- ✅ **Safe Output**: user input is HTML-escaped to keep pages from breaking
+- ✅ **Responsive UI**: clean, consistent styling across all pages
 
+---
 
-\## Requirements
+## 🛠️ Technologies Used
 
-\- JDK
+- Java (JDK 1.8)
+- Java Servlet
+- JSP (JavaServer Pages)
+- JavaBean
+- JDBC
+- Apache Derby (Java DB)
+- HTML5 and CSS3
+- GlassFish Server 4.1.1
+- NetBeans IDE
 
-\- NetBeans IDE
+---
 
-\- Apache Tomcat Server
+## 📁 Project Structure
 
+```
+PersonalProfile
+├── Web Pages
+│   ├── index.html          # Create profile form
+│   ├── profile.jsp         # Profile details after saving
+│   └── viewProfiles.jsp    # All profiles + search
+├── Source Packages
+│   └── com.profile
+│       ├── ProfileBean.java      # Model
+│       └── ProfileServlet.java   # Controller
+├── database.sql            # Database script
+└── README.md
+```
 
+---
 
-\## How to Run
+## 🗄️ Database Setup
 
-1\. Open NetBeans IDE.
+1. Open NetBeans → **Services** tab → **Databases** → **Java DB**.
+2. Create a database named **`StudentProfilesDB`**.
+3. Connect to it and run the script in `database.sql`:
 
-2\. Select File → Open Project.
+```sql
+CREATE TABLE APP.PROFILE (
+    studentID    VARCHAR(20)  NOT NULL PRIMARY KEY,
+    name         VARCHAR(100) NOT NULL,
+    programme    VARCHAR(100),
+    email        VARCHAR(100),
+    hobbies      VARCHAR(255),
+    introduction VARCHAR(500)
+);
+```
 
-3\. Locate and open the PersonalProfile project folder.
+4. In GlassFish, create a **JDBC Connection Pool** that points to `StudentProfilesDB`.
+5. Create a **JDBC Resource** named **`jdbc/ProfileDB`** that uses that pool. The servlet looks up this exact name.
 
-4\. Configure Apache Tomcat as the application server.
+---
 
-5\. Right-click the project and select Run.
+## ▶️ How to Run
 
-6\. The application will open in your web browser.
+1. Open **NetBeans IDE**.
+2. Go to **File → Open Project** and select the project folder.
+3. Make sure **GlassFish Server 4.1.1** is added under the **Services** tab.
+4. Start the Java DB server and connect to `StudentProfilesDB`.
+5. Right-click the project and choose **Clean and Build**.
+6. Right-click the project and choose **Run**.
+7. The app opens in your browser at:
 
+```
+http://localhost:8080/PersonalProfile/
+```
 
+> The URL name depends on your project name in NetBeans.
 
+---
 
+## 🖼️ Screenshots
 
+### Create Profile
+![Create Profile](screenshots/create.png)
+
+### Profile Details
+![Profile Details](screenshots/profile.png)
+
+### View All Profiles
+![View All Profiles](screenshots/view.png)
+
+### Search Result
+![Search Result](screenshots/search.png)
+
+---
+
+## 📌 Notes
+
+- Student ID is the primary key, so each ID can only be saved once.
+- The search is case-insensitive and matches part of the text.
+
+---
+
+<div align="center">
+
+Made for **CSC584** by YOUR FULL NAME
+
+</div>
