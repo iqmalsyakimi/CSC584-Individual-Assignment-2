@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| **Name** | YOUR FULL NAME |
-| **Student ID** | YOUR STUDENT ID |
+| **Name** | MUHAMMAD IQMAL SYAKIMI BIN IBRAHIM |
+| **Student ID** | 2026138741 |
 | **Course** | CSC584 |
 | **Assignment** | Individual Assignment 2 |
 
