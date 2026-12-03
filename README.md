@@ -43,12 +43,14 @@ The Student Profile Management System is a Java web application that lets users 
 - ✅ **Save to Database**: profile data is stored using JDBC
 - ✅ **Profile Details Page**: shows the submitted profile after it is saved
 - ✅ **View All Profiles**: displays every record in a neat table
-- ✅ **Search Profile** (Option A): search by Student ID, Name or Programme
-- ✅ **Duplicate ID Handling**: shows a friendly message if the Student ID already exists
-- ✅ **Safe Output**: user input is HTML-escaped to keep pages from breaking
-- ✅ **Responsive UI**: clean, consistent styling across all pages
+- ✅ **Search Profile** (Option A): search by Student ID or Name
+- ✅ **Edit Profile** (Option B): update an existing profile
+- ✅ **Delete Profile** (Option C): remove a profile, with a confirmation popup
+- ✅ **Filter Profiles** (Option D): filter by Programme and Hobbies
+- ✅ **Duplicate ID Handling**: friendly message if the Student ID already exists
+- ✅ **Safe Output**: user input is HTML-escaped
 
----
+-----
 
 ## 🛠️ Technologies Used
 
